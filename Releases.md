@@ -1,5 +1,8 @@
 # Wingflight Lua EdgeTX/OpenTX Updater Release Notes
 
+## 1.0.8
+- Build the macOS Apple Silicon updater on GitHub's macos-15 runner, as macos-14 is retired.
+
 ## 1.0.7
 - Version bump for release alignment; no updater-relevant changes this cycle.
 
